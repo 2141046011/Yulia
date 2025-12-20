@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OC展示 | 我的个人主页</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+    <nav class="navbar">
+        <div class="logo">
+            <h1><a href="index.html">我的个人主页</a></h1>
+        </div>
+        <ul class="nav-menu">
+            <li class="nav-item"><a href="index.html" class="nav-link">返回主页</a></li>
+            <li class="nav-item"><a href="#oc-list" class="nav-link">OC列表</a></li>
+        </ul>
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+</header>
+
+    <main>
+        <section id="oc-intro" class="hero">
+            <div class="hero-content">
+                <h2>我的原创角色展示</h2>
+                <p class="description">
+                    <!-- 在这里写OC展示页的总体介绍 -->
+                   背景是时间线架空西幻，平行时空设定，主时空有两个【有魔法有能力学习，种族，战争，打怪，奇幻生物，冒险向的故事】另一个时空是【没有纯人类，和平，校园pa，纯日常向】，两者的时间按常理来说应该是，战争在前和平在后。但是因为是平时时空，所以少数时候会出现不稳定，时空交错的情况。
+                </p>
+            </div>
+        </section>
+
+        <section id="oc-list" class="section">
+            <div class="container">
+                <h2 class="section-title">OC列表</h2>
+                
+                <!-- OC 1 -->
+<div class="oc-card">
+    <div class="oc-img">
+        <img src="images/OC一.png" alt="OC角色1">
+    </div>
+    <div class="oc-content">
+        <h3>Christina•Stephanie </h3>
+        <p class="oc-description">
+            性格：比较胆小，软软糯糯的，特别特别容易哭，总是委委屈屈
+        </p>
+        <a href="oc-detail.html?oc=1" class="btn btn-view-detail">查看详细设定</a>
+    </div>
+</div>
+
+<div class="oc-card">
+    <div class="oc-img">
+        <img src="images/OC二.png" alt="OC角色2">
+    </div>
+    <div class="oc-content">
+        <h3>Aurora•Eileen </h3>
+        <p class="oc-description">
+         性格：开朗，活泼，阳光积极向上的小女孩，似乎具有某种强大的感染力，可以让身边的人都开心起来忘却烦恼。
+        </p>
+        <a href="oc-detail.html?oc=2" class="btn btn-view-detail">查看详细设定</a>
+    </div>
+</div>
+                
+                <!-- 可以继续添加更多OC卡片 -->
+                <!-- 复制上面的oc-card结构，修改内容即可 -->
+                
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 我的个人主页. 保留所有权利.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
